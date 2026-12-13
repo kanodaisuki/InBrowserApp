@@ -2,6 +2,8 @@ import { mkdir } from "node:fs/promises"
 import { resolve } from "node:path"
 import { fileURLToPath } from "node:url"
 
+import { ToolContractError } from "@workspace/tool-sdk"
+
 import {
   createPageLoadersSource,
   createRegistrySource,
@@ -16,7 +18,38 @@ import {
 } from "./generate/io"
 import { discoverToolManifestSources, loadToolManifests } from "./generate/load"
 import { createSearchSuggestionSources } from "./generate/search-suggestions"
-import type { ToolRegistryGenerationOptions } from "./types"
+import type {
+  ToolRegistryEntrySource,
+  ToolRegistryGenerationOptions,
+} from "./types"
+
+function parseRequestedTools(value: string | undefined) {
+  return (value ?? "")
+    .split(",")
+    .map((slug) => slug.trim())
+    .filter(Boolean)
+}
+
+export function selectToolSources(
+  sources: readonly ToolRegistryEntrySource[],
+  requestedTools: readonly string[]
+) {
+  if (requestedTools.length === 0) {
+    return sources
+  }
+
+  const knownSlugs = new Set(sources.map(({ directoryName }) => directoryName))
+  const missing = requestedTools.filter((slug) => !knownSlugs.has(slug))
+
+  if (missing.length > 0) {
+    throw new ToolContractError("Unknown tool selection.", [
+      `TOOL_REGISTRY_TOOLS references missing tool directories: ${missing.join(", ")}.`,
+    ])
+  }
+
+  const selected = new Set(requestedTools)
+  return sources.filter(({ directoryName }) => selected.has(directoryName))
+}
 
 async function generateToolRegistryArtifacts(
   options: ToolRegistryGenerationOptions = {}
@@ -26,15 +59,22 @@ async function generateToolRegistryArtifacts(
   // First pass: glob tools/*/package.json (filesystem only, no module imports)
   // and sync the registry's own package.json so workspace symlinks for every
   // discovered tool exist before we try to import their manifests.
-  const sources = await discoverToolManifestSources(paths.toolsRoot)
-  const dependenciesChanged = await syncRegistryPackageDependencies(
-    paths,
-    sources
-  )
+  const allSources = await discoverToolManifestSources(paths.toolsRoot)
+  const requestedTools = parseRequestedTools(process.env.TOOL_REGISTRY_TOOLS)
+  const sources = selectToolSources(allSources, requestedTools)
 
-  assertDependenciesInSync(dependenciesChanged, paths)
+  // A tool subset keeps every dependency, so installing the full workspace
+  // stays valid and the committed package.json keeps its usual shape.
+  if (requestedTools.length === 0) {
+    const dependenciesChanged = await syncRegistryPackageDependencies(
+      paths,
+      sources
+    )
 
-  const manifests = await loadToolManifests(sources)
+    assertDependenciesInSync(dependenciesChanged, paths)
+  }
+
+  const manifests = await loadToolManifests(sources, allSources)
 
   await mkdir(paths.generatedRoot, { recursive: true })
 

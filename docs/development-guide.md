@@ -28,6 +28,7 @@ prefer `git show origin/legacy/vue:<path>` over checking the branch out.
 ```bash
 pnpm dev                     # tool-registry:generate + astro dev (apps/web)
 pnpm build                   # tool-registry:generate + astro build
+TOOL_REGISTRY_TOOLS=<slug>[,<slug>] pnpm build  # build a tool subset for deployment
 pnpm tool-registry:generate  # regenerate packages/tool-registry/src/generated/*
 pnpm quality:check           # all catalog contracts + actual tool icon mappings
 pnpm test                    # vitest run --silent
@@ -232,6 +233,12 @@ Lint and formatting:
 
 - `pnpm build`, `pnpm dev`, and `pnpm typecheck` all run
   `pnpm tool-registry:generate` first.
+- `TOOL_REGISTRY_TOOLS` narrows the generated registry, routes, search index,
+  and sitemap to the listed tools. It skips the `@tool/*` dependency sync, so
+  `packages/tool-registry/package.json` and `pnpm install` stay untouched. A
+  filtered build still rewrites the committed files under
+  `packages/tool-registry/src/generated/`; run `pnpm tool-registry:generate`
+  without the variable to restore them before committing.
 - The generator writes committed source files into
   `packages/tool-registry/src/generated/`.
 - `apps/web/dist` is a build output and should not be edited manually or

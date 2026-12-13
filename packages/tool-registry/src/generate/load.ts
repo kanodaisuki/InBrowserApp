@@ -192,9 +192,10 @@ export function assertRelatedToolDeclarations(
   tools: readonly Pick<
     ToolRegistryEntry,
     "slug" | "relatedGroups" | "relatedTools"
-  >[]
+  >[],
+  knownSlugs: Iterable<string> = tools.map(({ slug }) => slug)
 ) {
-  const slugs = new Set(tools.map(({ slug }) => slug))
+  const slugs = new Set(knownSlugs)
   const issues: string[] = []
 
   for (const tool of tools) {
@@ -219,8 +220,22 @@ export function assertRelatedToolDeclarations(
   }
 }
 
+// A generated subset of tools can still pin tools that were left out. Drop
+// those pins so recommendations never link to a page the build does not emit.
+export function pruneRelatedTools(
+  relatedTools: readonly string[] | undefined,
+  selectedSlugs: ReadonlySet<string>
+) {
+  if (!relatedTools?.some((slug) => !selectedSlugs.has(slug))) {
+    return relatedTools
+  }
+
+  return relatedTools.filter((slug) => selectedSlugs.has(slug))
+}
+
 export async function loadToolManifests(
-  manifestSources: readonly ToolRegistryEntrySource[]
+  manifestSources: readonly ToolRegistryEntrySource[],
+  validationSources: readonly ToolRegistryEntrySource[] = manifestSources
 ) {
   const manifests: LoadedToolManifest[] = []
   const slugOwners = new Map<string, string>()
@@ -251,11 +266,33 @@ export async function loadToolManifests(
     })
   }
 
+  // Validate against every discovered tool so a filtered build still reports
+  // typos, then drop pins that point outside the generated selection.
   assertRelatedToolDeclarations(
-    manifests.map(({ registryEntry }) => registryEntry)
+    manifests.map(({ registryEntry }) => registryEntry),
+    validationSources.map(({ directoryName }) => directoryName)
   )
 
-  return manifests.sort((left, right) =>
-    left.registryEntry.slug.localeCompare(right.registryEntry.slug)
+  const selectedSlugs = new Set(
+    manifestSources.map(({ directoryName }) => directoryName)
   )
+
+  return manifests
+    .map((loaded) => {
+      const relatedTools = pruneRelatedTools(
+        loaded.registryEntry.relatedTools,
+        selectedSlugs
+      )
+
+      return {
+        ...loaded,
+        registryEntry:
+          relatedTools === loaded.registryEntry.relatedTools
+            ? loaded.registryEntry
+            : { ...loaded.registryEntry, relatedTools },
+      }
+    })
+    .sort((left, right) =>
+      left.registryEntry.slug.localeCompare(right.registryEntry.slug)
+    )
 }

@@ -1,6 +1,9 @@
 import { toolRegistry } from "../packages/tool-registry/src/generated/registry"
 import { describe, expect, test } from "vitest"
-import { assertRelatedToolDeclarations } from "../packages/tool-registry/src/generate/load"
+import {
+  assertRelatedToolDeclarations,
+  pruneRelatedTools,
+} from "../packages/tool-registry/src/generate/load"
 import { createRelatedToolIndex } from "../packages/tool-registry/src/related-tools"
 
 describe("related tool recommendations", () => {
@@ -65,6 +68,31 @@ describe("related tool recommendations", () => {
         { slug: "pin-only", relatedTools: ["group-only"] },
       ])
     ).not.toThrow()
+  })
+
+  test("validates pins against every known tool but prunes filtered ones", () => {
+    const source = { slug: "source", relatedTools: ["kept", "left-out"] }
+    const kept = { slug: "kept", relatedGroups: ["one"] }
+    const tools = [source, kept]
+
+    expect(() =>
+      assertRelatedToolDeclarations(tools, ["source", "kept", "left-out"])
+    ).not.toThrow()
+
+    const selected = new Set(["source", "kept"])
+    expect(pruneRelatedTools(source.relatedTools, selected)).toEqual(["kept"])
+    expect(
+      pruneRelatedTools(source.relatedTools, new Set([...selected, "left-out"]))
+    ).toBe(source.relatedTools)
+  })
+
+  test("rejects pins to tools that do not exist at all", () => {
+    expect(() =>
+      assertRelatedToolDeclarations(
+        [{ slug: "source", relatedTools: ["missing"] }],
+        ["source"]
+      )
+    ).toThrowError('unknown tool "missing"')
   })
 
   test.each([
