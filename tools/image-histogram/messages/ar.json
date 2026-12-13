@@ -1,7 +1,7 @@
 {
   "chooseImage": "اختر صورة",
   "replaceImage": "استبدل الصورة",
-  "dropHint": "أو أفلت صورة هنا",
+  "dropHint": "أو الصق صورة بـ Ctrl+V أو أفلتها هنا",
   "formatHint": "JPEG وPNG وWebP وغيرها من تنسيقات الصور التي يدعمها متصفحك.",
   "trySample": "جرّب صورة نموذجية",
   "sampleName": "صورة نموذجية",

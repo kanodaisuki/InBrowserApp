@@ -1,7 +1,7 @@
 {
   "chooseImage": "Chọn ảnh",
   "replaceImage": "Đổi ảnh",
-  "dropHint": "hoặc kéo và thả ảnh vào đây",
+  "dropHint": "hoặc dán ảnh bằng Ctrl+V, hoặc kéo thả ảnh vào đây",
   "formatHint": "JPEG, PNG, WebP và các định dạng ảnh khác mà trình duyệt hỗ trợ.",
   "trySample": "Thử ảnh mẫu",
   "sampleName": "Ảnh mẫu",

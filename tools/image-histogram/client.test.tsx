@@ -109,6 +109,29 @@ describe("Image Histogram Viewer", () => {
     expect((slider as HTMLInputElement).value).toBe("0")
   })
 
+  it("opens an image pasted from the clipboard", () => {
+    render(<ImageHistogram lang="en" messages={messages} />)
+
+    expect(
+      fireEvent.paste(window, {
+        clipboardData: {
+          files: [new File(["text"], "notes.txt", { type: "text/plain" })],
+        },
+      })
+    ).toBe(true)
+    expect(TestWorker.jobs).toHaveLength(0)
+
+    expect(fireEvent.paste(window, { clipboardData: { files: [photo] } })).toBe(
+      false
+    )
+    const job = TestWorker.jobs[0]!
+    expect(job.postMessage).toHaveBeenCalledWith(photo)
+
+    reply(job, { preview, histogram: histogram(), width: 2, height: 1 })
+    expect(screen.getByText("2 × 1")).toBeTruthy()
+    expect(screen.getByRole("status").textContent).toContain(photo.name)
+  })
+
   it("replaces pending work and keeps the previous good result on failure", () => {
     const { container, unmount } = render(
       <ImageHistogram lang="en" messages={messages} />

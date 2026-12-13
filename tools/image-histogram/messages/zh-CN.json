@@ -1,7 +1,7 @@
 {
   "chooseImage": "选择图片",
   "replaceImage": "更换图片",
-  "dropHint": "也可将图片拖到这里",
+  "dropHint": "或按 Ctrl+V 粘贴图片，也可将图片拖到这里",
   "formatHint": "支持 JPEG、PNG、WebP 等浏览器可读取的图片格式。",
   "trySample": "试用示例",
   "sampleName": "示例照片",

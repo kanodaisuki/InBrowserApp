@@ -1,7 +1,7 @@
 {
   "chooseImage": "בחירת תמונה",
   "replaceImage": "החלפת תמונה",
-  "dropHint": "או גררו תמונה לכאן",
+  "dropHint": "או הדביקו תמונה ב-Ctrl+V, או גררו אותה לכאן",
   "formatHint": "JPEG,‏ PNG,‏ WebP ופורמטים נוספים של תמונות שהדפדפן תומך בהם.",
   "trySample": "פתיחת תמונה לדוגמה",
   "sampleName": "תמונה לדוגמה",

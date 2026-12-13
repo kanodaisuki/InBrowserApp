@@ -1,7 +1,7 @@
 {
   "chooseImage": "Velg et bilde",
   "replaceImage": "Bytt bilde",
-  "dropHint": "eller slipp et bilde her",
+  "dropHint": "eller lim inn et bilde med Ctrl+V, eller slipp det her",
   "formatHint": "JPEG, PNG, WebP og andre bildeformater nettleseren støtter.",
   "trySample": "Prøv et eksempel",
   "sampleName": "Eksempelbilde",

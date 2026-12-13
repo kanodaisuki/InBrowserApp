@@ -1,7 +1,7 @@
 {
   "chooseImage": "Pilih imej",
   "replaceImage": "Ganti imej",
-  "dropHint": "atau seret dan lepaskan imej di sini",
+  "dropHint": "atau tampal imej dengan Ctrl+V, atau lepaskan di sini",
   "formatHint": "JPEG, PNG, WebP dan format imej lain yang disokong oleh pelayar anda.",
   "trySample": "Cuba foto contoh",
   "sampleName": "Foto contoh",

@@ -1,7 +1,7 @@
 {
   "chooseImage": "画像を選択",
   "replaceImage": "画像を差し替え",
-  "dropHint": "またはここに画像をドロップ",
+  "dropHint": "または Ctrl+V で画像を貼り付けるか、ここにドロップ",
   "formatHint": "JPEG、PNG、WebP など、ブラウザーが対応する画像形式を使用できます。",
   "trySample": "サンプルを試す",
   "sampleName": "サンプル写真",

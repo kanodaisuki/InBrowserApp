@@ -1,7 +1,7 @@
 {
   "chooseImage": "Afbeelding kiezen",
   "replaceImage": "Afbeelding vervangen",
-  "dropHint": "of sleep een afbeelding hierheen",
+  "dropHint": "of plak een afbeelding met Ctrl+V, of sleep haar hierheen",
   "formatHint": "JPEG, PNG, WebP en andere afbeeldingsindelingen die je browser ondersteunt.",
   "trySample": "Probeer een voorbeeld",
   "sampleName": "Voorbeeldfoto",

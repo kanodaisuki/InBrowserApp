@@ -1,7 +1,7 @@
 {
   "chooseImage": "Elegir imagen",
   "replaceImage": "Cambiar imagen",
-  "dropHint": "o suelta una imagen aquí",
+  "dropHint": "o pega una imagen con Ctrl+V o suéltala aquí",
   "formatHint": "JPEG, PNG, WebP y otros formatos compatibles con tu navegador.",
   "trySample": "Probar con un ejemplo",
   "sampleName": "Foto de ejemplo",

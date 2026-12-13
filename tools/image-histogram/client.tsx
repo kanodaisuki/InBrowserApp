@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react"
+import { useEffect, useEffectEvent, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { ImageUp, LoaderCircle } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
@@ -35,6 +35,23 @@ export default function ImageHistogram({
     },
     [result]
   )
+
+  const pasteImage = useEffectEvent((event: ClipboardEvent) => {
+    const file = Array.from(event.clipboardData?.files ?? []).find((item) =>
+      item.type.startsWith("image/")
+    )
+
+    if (!file) return
+
+    event.preventDefault()
+    open(file)
+  })
+  useEffect(() => {
+    const handlePaste = (event: ClipboardEvent) => pasteImage(event)
+
+    window.addEventListener("paste", handlePaste)
+    return () => window.removeEventListener("paste", handlePaste)
+  }, [])
 
   function open(source: File | "sample") {
     worker.current?.terminate()

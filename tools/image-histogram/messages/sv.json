@@ -1,7 +1,7 @@
 {
   "chooseImage": "Välj en bild",
   "replaceImage": "Byt bild",
-  "dropHint": "eller släpp en bild här",
+  "dropHint": "eller klistra in en bild med Ctrl+V, eller släpp den här",
   "formatHint": "JPEG, PNG, WebP och andra bildformat som webbläsaren stöder.",
   "trySample": "Prova ett exempel",
   "sampleName": "Exempelfoto",

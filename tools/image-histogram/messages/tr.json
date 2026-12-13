@@ -1,7 +1,7 @@
 {
   "chooseImage": "Görsel seç",
   "replaceImage": "Görseli değiştir",
-  "dropHint": "veya bir görseli buraya bırakın",
+  "dropHint": "veya Ctrl+V ile bir görsel yapıştırın ya da buraya bırakın",
   "formatHint": "JPEG, PNG, WebP ve tarayıcınızın desteklediği diğer görsel biçimleri.",
   "trySample": "Örneği dene",
   "sampleName": "Örnek fotoğraf",

@@ -1,7 +1,7 @@
 {
   "chooseImage": "Pilih gambar",
   "replaceImage": "Ganti gambar",
-  "dropHint": "atau seret dan lepas gambar di sini",
+  "dropHint": "atau tempel gambar dengan Ctrl+V, atau seret ke sini",
   "formatHint": "JPEG, PNG, WebP, dan format gambar lain yang didukung browser.",
   "trySample": "Coba foto contoh",
   "sampleName": "Foto contoh",
