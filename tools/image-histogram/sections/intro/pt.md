@@ -15,3 +15,5 @@ Use a escala **Linear** para que a altura de cada barra seja proporcional à con
 ## O que o visualizador mede
 
 O visualizador conta os pixels da imagem de 8 bits renderizada pelo navegador, nas dimensões originais. O brilho é calculado a partir dos valores de vermelho, verde e azul, dando mais peso ao verde. Os pixels totalmente transparentes são ignorados e cada pixel parcialmente transparente é contado uma vez, embora seus valores RGB possam ser arredondados durante a renderização. Em imagens animadas, é analisado um único quadro. Suas imagens são processadas no seu dispositivo.
+
+Passe o ponteiro sobre a prévia ou toque nela para amostrar a cor de um pixel; a leitura mostra um marcador na roda de cores com valores RGB e HSV, e pelo teclado você pode mover a amostra com as setas. O conta-gotas amostra a imagem de prévia, não os pixels originais em resolução total.

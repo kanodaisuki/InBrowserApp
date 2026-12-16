@@ -15,3 +15,5 @@ Con la scala **Lineare**, l’altezza di ogni barra è proporzionale al numero d
 ## Che cosa misura il visualizzatore
 
 Il visualizzatore conta i pixel dell’immagine a 8 bit renderizzata dal browser, alle dimensioni originali. La luminosità si ricava combinando i valori di rosso, verde e blu, con un peso maggiore per il verde. I pixel completamente trasparenti vengono ignorati e ogni pixel parzialmente trasparente viene contato una sola volta. Il browser può arrotondarne i valori RGB durante il rendering. Per le immagini animate viene analizzato un solo fotogramma. Le immagini vengono elaborate sul tuo dispositivo.
+
+Passa il puntatore sull’anteprima o toccala per campionare il colore di un pixel; la lettura mostra un indicatore sulla ruota cromatica con i valori RGB e HSV, e da tastiera puoi spostare il campione con le frecce. Il contagocce campiona l’immagine di anteprima, non i pixel originali a piena risoluzione.

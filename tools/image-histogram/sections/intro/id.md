@@ -15,3 +15,5 @@ Gunakan **Linear** agar tinggi batang berbanding lurus dengan jumlah piksel. Cob
 ## Apa yang diukur
 
 Alat ini menghitung piksel dari gambar 8-bit yang dirender oleh browser pada ukuran aslinya. Kecerahan dihitung dari gabungan nilai merah, hijau, dan biru, dengan bobot terbesar untuk hijau. Piksel yang sepenuhnya transparan dilewati, sedangkan setiap piksel yang transparan sebagian dihitung satu kali, meskipun nilai RGB-nya dapat dibulatkan saat perenderan. Gambar animasi dianalisis sebagai satu bingkai diam. Gambar diproses di perangkat Anda.
+
+Arahkan kursor ke atau ketuk pratinjau untuk mengambil sampel warna piksel; tampilan menunjukkan penanda pada roda warna beserta nilai RGB dan HSV, dan pengguna keyboard dapat memindahkan sampel dengan tombol panah. Pengambil warna mengambil sampel dari gambar pratinjau, bukan piksel asli beresolusi penuh.

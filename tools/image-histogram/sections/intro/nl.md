@@ -15,3 +15,5 @@ Bij **Lineair** is de hoogte van een staaf recht evenredig met het aantal pixels
 ## Wat de viewer meet
 
 De viewer telt de pixels in de 8-bits afbeelding die de browser rendert, op de oorspronkelijke afmetingen. De helderheid is een gewogen combinatie van rood, groen en blauw, waarbij groen het zwaarst meetelt. Volledig transparante pixels worden overgeslagen. Elke gedeeltelijk transparante pixel telt één keer mee. Bij het renderen kunnen de RGB-waarden van die pixel worden afgerond. Van een geanimeerde afbeelding wordt één stilstaand frame geanalyseerd. Je apparaat verwerkt de afbeeldingen lokaal.
+
+Beweeg over de voorvertoning of tik erop om een pixelkleur te bepalen; de uitlezing toont een marker in het kleurenwiel met RGB- en HSV-waarden, en met het toetsenbord verplaats je de bepaling met de pijltjestoetsen. De pipet bemonstert de voorvertoningsafbeelding, niet de oorspronkelijke pixels op volledige resolutie.

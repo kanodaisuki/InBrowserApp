@@ -24,5 +24,13 @@
   "highlights": "Sorotan",
   "atBlack": "Pada tingkat 0",
   "atWhite": "Pada tingkat 255",
-  "transparent": "Gambar ini sepenuhnya transparan. Buka gambar lain untuk melihat histogram."
+  "transparent": "Gambar ini sepenuhnya transparan. Buka gambar lain untuk melihat histogram.",
+  "pickColor": "Ambil warna dari gambar",
+  "pickColorHint": "Arahkan kursor ke atau ketuk gambar untuk mengambil sampel warna. Saat fokus keyboard, gunakan tombol panah.",
+  "sampledColor": "Warna sampel",
+  "transparentPixel": "Piksel transparan",
+  "hue": "Rona",
+  "saturation": "Saturasi",
+  "value": "Nilai",
+  "alpha": "Alfa"
 }

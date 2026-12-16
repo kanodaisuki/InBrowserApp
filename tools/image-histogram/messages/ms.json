@@ -24,5 +24,13 @@
   "highlights": "Bahagian cerah",
   "atBlack": "Pada aras 0",
   "atWhite": "Pada aras 255",
-  "transparent": "Imej ini lutsinar sepenuhnya. Buka imej lain untuk melihat histogram."
+  "transparent": "Imej ini lutsinar sepenuhnya. Buka imej lain untuk melihat histogram.",
+  "pickColor": "Ambil warna daripada imej",
+  "pickColorHint": "Halakan penuding ke atau ketik imej untuk menyampel warna. Apabila fokus papan kekunci, gunakan kekunci anak panah.",
+  "sampledColor": "Warna sampel",
+  "transparentPixel": "Piksel lutsinar",
+  "hue": "Rona",
+  "saturation": "Ketepuan",
+  "value": "Nilai",
+  "alpha": "Alfa"
 }

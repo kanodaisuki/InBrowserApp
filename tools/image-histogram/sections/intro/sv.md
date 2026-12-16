@@ -15,3 +15,5 @@ Med skalan **Linjär** är staplarnas höjd direkt proportionell mot antalet pix
 ## Vad histogramvisaren mäter
 
 Visaren räknar pixlarna i den 8-bitarsbild som webbläsaren återger, med bildens ursprungliga mått. Ljusstyrkan beräknas som en viktad kombination av rött, grönt och blått. Grönt väger tyngst. Helt genomskinliga pixlar hoppas över, och varje delvis genomskinlig pixel räknas en gång. När bilden återges kan de pixlarnas RGB-värden avrundas. Animerade bilder analyseras som en stillbild. Bilderna bearbetas på din enhet.
+
+Hovra över eller tryck på förhandsvisningen för att sampla en pixelfärg; avläsningen visar en markör i färgcirkeln med RGB- och HSV-värden, och med tangentbordet flyttar du provpunkten med piltangenterna. Färgpipetten samplar förhandsvisningsbilden, inte originalets pixlar i full upplösning.

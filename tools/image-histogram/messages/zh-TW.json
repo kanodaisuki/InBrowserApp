@@ -24,5 +24,13 @@
   "highlights": "亮部",
   "atBlack": "色階 0",
   "atWhite": "色階 255",
-  "transparent": "這張圖片完全透明。請開啟另一張圖片查看色階分佈圖。"
+  "transparent": "這張圖片完全透明。請開啟另一張圖片查看色階分佈圖。",
+  "pickColor": "從圖片取色",
+  "pickColorHint": "將指標移到圖片上或輕點圖片即可取色；圖片取得鍵盤焦點後，可用方向鍵移動取樣點。",
+  "sampledColor": "取樣顏色",
+  "transparentPixel": "透明像素",
+  "hue": "色相",
+  "saturation": "飽和度",
+  "value": "明度",
+  "alpha": "透明度"
 }

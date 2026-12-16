@@ -15,3 +15,5 @@ Gunakan **Linear** supaya tinggi bar berkadar terus dengan bilangan piksel. Cuba
 ## Perkara yang diukur
 
 Pemapar mengira piksel daripada imej 8 bit yang dipaparkan oleh pelayar pada saiz asal. Kecerahan dikira daripada gabungan nilai merah, hijau dan biru, dengan pemberat tertinggi untuk hijau. Piksel yang lutsinar sepenuhnya dilangkau dan setiap piksel yang separa lutsinar dikira sekali, walaupun nilai RGB-nya mungkin dibundarkan semasa imej dipaparkan. Imej beranimasi dianalisis sebagai satu bingkai pegun. Imej anda diproses pada peranti anda.
+
+Halakan penuding ke atau ketik pratonton untuk menyampel warna piksel; bacaan menunjukkan penanda pada roda warna bersama nilai RGB dan HSV, dan pengguna papan kekunci boleh mengalihkan sampel dengan kekunci anak panah. Penyerap warna menyampel imej pratonton, bukan piksel asal pada resolusi penuh.

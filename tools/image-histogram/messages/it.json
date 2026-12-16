@@ -24,5 +24,13 @@
   "highlights": "Luci",
   "atBlack": "Al livello 0",
   "atWhite": "Al livello 255",
-  "transparent": "L’immagine è completamente trasparente. Aprine un’altra per vederne l’istogramma."
+  "transparent": "L’immagine è completamente trasparente. Aprine un’altra per vederne l’istogramma.",
+  "pickColor": "Preleva il colore dall’immagine",
+  "pickColorHint": "Passa il puntatore sull’immagine o toccala per campionare un colore. Con il focus da tastiera, usa le frecce.",
+  "sampledColor": "Colore campionato",
+  "transparentPixel": "Pixel trasparente",
+  "hue": "Tinta",
+  "saturation": "Saturazione",
+  "value": "Valore",
+  "alpha": "Alfa"
 }

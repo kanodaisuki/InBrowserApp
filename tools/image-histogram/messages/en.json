@@ -24,5 +24,13 @@
   "highlights": "Highlights",
   "atBlack": "At level 0",
   "atWhite": "At level 255",
-  "transparent": "This image is fully transparent. Open another image to see a histogram."
+  "transparent": "This image is fully transparent. Open another image to see a histogram.",
+  "pickColor": "Pick color from image",
+  "pickColorHint": "Move over or tap the image to sample a color; with keyboard focus, use the arrow keys.",
+  "sampledColor": "Sampled color",
+  "transparentPixel": "Transparent pixel",
+  "hue": "Hue",
+  "saturation": "Saturation",
+  "value": "Value",
+  "alpha": "Alpha"
 }

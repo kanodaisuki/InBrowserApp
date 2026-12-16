@@ -24,5 +24,13 @@
   "highlights": "Høylys",
   "atBlack": "Ved nivå 0",
   "atWhite": "Ved nivå 255",
-  "transparent": "Bildet er helt gjennomsiktig. Åpne et annet bilde for å se et histogram."
+  "transparent": "Bildet er helt gjennomsiktig. Åpne et annet bilde for å se et histogram.",
+  "pickColor": "Hent farge fra bildet",
+  "pickColorHint": "Beveg markøren over eller trykk på bildet for å hente en farge. Bruk piltastene når bildet har tastaturfokus.",
+  "sampledColor": "Hentet farge",
+  "transparentPixel": "Gjennomsiktig piksel",
+  "hue": "Fargetone",
+  "saturation": "Metning",
+  "value": "Verdi",
+  "alpha": "Alfa"
 }

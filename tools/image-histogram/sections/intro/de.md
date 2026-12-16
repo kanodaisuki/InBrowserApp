@@ -15,3 +15,5 @@ Mit der Einstellung **Linear** ist die Balkenhöhe direkt proportional zur Pixel
 ## Was der Betrachter misst
 
 Der Betrachter zählt die Pixel des vom Browser gerenderten 8-Bit-Bildes in Originalgröße. Für die Helligkeit werden die Rot-, Grün- und Blauwerte gewichtet. Grün hat das größte Gewicht. Vollständig transparente Pixel werden übersprungen. Jedes teilweise transparente Pixel zählt einmal. Beim Rendern können seine RGB-Werte gerundet werden. Bei animierten Bildern wird ein Einzelbild analysiert. Die Verarbeitung findet auf deinem Gerät statt.
+
+Fahre über die Vorschau oder tippe darauf, um eine Pixelfarbe aufzunehmen. Die Anzeige zeigt eine Markierung im Farbrad sowie RGB- und HSV-Werte; mit der Tastatur kannst du die Probe mit den Pfeiltasten verschieben. Die Pipette beprobt das Vorschaubild, nicht die Pixel des Originals in voller Auflösung.

@@ -15,3 +15,5 @@ Choisissez l’échelle **Linéaire** pour que la hauteur de chaque barre soit p
 ## Ce que mesure la visionneuse
 
 La visionneuse compte les pixels de l’image 8 bits rendue par le navigateur, à ses dimensions d’origine. La luminosité est calculée en combinant les valeurs des canaux rouge, vert et bleu, avec une pondération plus forte pour le vert. Les pixels entièrement transparents sont ignorés et chaque pixel partiellement transparent est compté une fois. Ses valeurs RVB peuvent être arrondies lors du rendu. Pour une image animée, l’analyse porte sur une seule image fixe. Vos images sont traitées sur votre appareil.
+
+Survolez l’aperçu ou touchez-le pour prélever la couleur d’un pixel ; le relevé affiche un repère sur la roue chromatique avec les valeurs RVB et HSV, et au clavier, les flèches déplacent le prélèvement. La pipette échantillonne l’image d’aperçu, pas les pixels d’origine en pleine résolution.

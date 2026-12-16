@@ -24,5 +24,13 @@
   "highlights": "Światła",
   "atBlack": "Na poziomie 0",
   "atWhite": "Na poziomie 255",
-  "transparent": "Ten obraz jest całkowicie przezroczysty. Otwórz inny obraz, aby wyświetlić histogram."
+  "transparent": "Ten obraz jest całkowicie przezroczysty. Otwórz inny obraz, aby wyświetlić histogram.",
+  "pickColor": "Pobierz kolor z obrazu",
+  "pickColorHint": "Najedź na obraz lub stuknij go, aby pobrać próbkę koloru. Przy fokusie klawiatury użyj strzałek.",
+  "sampledColor": "Pobrany kolor",
+  "transparentPixel": "Przezroczysty piksel",
+  "hue": "Odcień",
+  "saturation": "Nasycenie",
+  "value": "Wartość",
+  "alpha": "Alfa"
 }

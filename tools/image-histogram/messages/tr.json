@@ -24,5 +24,13 @@
   "highlights": "Açık tonlar",
   "atBlack": "Düzey 0",
   "atWhite": "Düzey 255",
-  "transparent": "Bu görsel tamamen saydam. Histogramı görmek için başka bir görsel açın."
+  "transparent": "Bu görsel tamamen saydam. Histogramı görmek için başka bir görsel açın.",
+  "pickColor": "Görselden renk seç",
+  "pickColorHint": "Renk örneklemek için görselin üzerine gelin veya dokunun. Klavye odağındayken ok tuşlarını kullanın.",
+  "sampledColor": "Örneklenen renk",
+  "transparentPixel": "Saydam piksel",
+  "hue": "Renk tonu",
+  "saturation": "Doygunluk",
+  "value": "Değer",
+  "alpha": "Alfa"
 }

@@ -11,10 +11,11 @@ const preview = new Blob()
 const postMessage = vi.fn()
 const getContext = vi.fn(() => context)
 const decode = vi.fn(async () => bitmap)
+const convertToBlob = vi.fn(async () => preview)
 
 class Canvas {
   getContext = getContext
-  convertToBlob = vi.fn(async () => preview)
+  convertToBlob = convertToBlob
 
   constructor(
     public width: number,
@@ -81,6 +82,7 @@ describe("histogram worker", () => {
       histogram: { pixels: 2 },
     })
     expect(reply?.histogram.bins.red[255]).toBe(2)
+    expect(convertToBlob).toHaveBeenCalledWith({ type: "image/png" })
     expect(bitmap.close).toHaveBeenCalledOnce()
   })
 

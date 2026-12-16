@@ -24,5 +24,13 @@
   "highlights": "Högdagrar",
   "atBlack": "Vid nivå 0",
   "atWhite": "Vid nivå 255",
-  "transparent": "Bilden är helt genomskinlig. Öppna en annan bild för att visa ett histogram."
+  "transparent": "Bilden är helt genomskinlig. Öppna en annan bild för att visa ett histogram.",
+  "pickColor": "Hämta färg från bilden",
+  "pickColorHint": "Hovra över eller tryck på bilden för att sampla en färg. Använd piltangenterna när bilden har tangentbordsfokus.",
+  "sampledColor": "Samplad färg",
+  "transparentPixel": "Genomskinlig pixel",
+  "hue": "Nyans",
+  "saturation": "Mättnad",
+  "value": "Värde",
+  "alpha": "Alfa"
 }

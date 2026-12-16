@@ -24,5 +24,13 @@
   "highlights": "高光",
   "atBlack": "色阶 0",
   "atWhite": "色阶 255",
-  "transparent": "这张图片完全透明。请打开另一张图片查看直方图。"
+  "transparent": "这张图片完全透明。请打开另一张图片查看直方图。",
+  "pickColor": "从图片取色",
+  "pickColorHint": "将指针移到图片上或轻点图片即可取色；图片获得键盘焦点后，可用方向键移动采样点。",
+  "sampledColor": "采样颜色",
+  "transparentPixel": "透明像素",
+  "hue": "色相",
+  "saturation": "饱和度",
+  "value": "明度",
+  "alpha": "透明度"
 }

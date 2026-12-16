@@ -15,3 +15,5 @@ Grafiğin iki ucundan birindeki sivri tepe, ayrıntıların kaybolduğu gölge v
 ## Görüntüleyici neyi ölçer?
 
 Görüntüleyici, tarayıcının özgün boyutunda işlediği 8 bitlik görselin piksellerini sayar. Parlaklık, kırmızı, yeşil ve mavi kanalların ağırlıklı birleşiminden hesaplanır. En yüksek ağırlık yeşil kanala verilir. Tamamen saydam pikseller atlanır, kısmen saydam piksellerin her biri bir kez sayılır. İşleme sırasında bu piksellerin RGB değerleri yuvarlanabilir. Animasyonlu görsellerde tek bir durağan kare analiz edilir. Görselleriniz cihazınızda işlenir.
+
+Bir piksel rengini örneklemek için önizlemenin üzerine gelin veya ona dokunun; okuma alanı renk çemberindeki işaretçiyi RGB ve HSV değerleriyle gösterir, klavye kullanıcıları örneği ok tuşlarıyla taşıyabilir. Renk seçici, orijinal tam çözünürlüklü pikselleri değil önizleme görselini örnekler.

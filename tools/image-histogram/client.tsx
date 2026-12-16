@@ -4,6 +4,7 @@ import { ImageUp, LoaderCircle } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
 import { HistogramChart } from "./histogram-chart"
 import type { Analysis, Reply } from "./histogram.worker"
+import { PreviewSampler } from "./preview-sampler"
 import type { Messages } from "./types"
 
 type Result = Omit<Analysis, "preview"> & { name: string; src: string }
@@ -20,7 +21,6 @@ export default function ImageHistogram({
   const [dragging, setDragging] = useState(false)
   const [status, setStatus] = useState<"idle" | "loading" | "error">("idle")
   const [result, setResult] = useState<Result | null>(null)
-  const number = new Intl.NumberFormat(lang)
 
   useEffect(
     () => () => {
@@ -209,23 +209,16 @@ export default function ImageHistogram({
 
       {result && (
         <div className="grid min-w-0 items-start gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)]">
-          <figure className="min-w-0 overflow-hidden rounded-lg border bg-card">
-            <div className="grid h-36 place-items-center bg-muted sm:h-64">
-              <img
-                src={result.src}
-                alt={m.preview}
-                className="h-full min-h-0 w-full object-contain"
-              />
-            </div>
-            <figcaption className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 px-4 py-3 text-sm">
-              <bdi className="min-w-0 font-medium [overflow-wrap:anywhere]">
-                {result.name}
-              </bdi>
-              <span dir="ltr" className="text-muted-foreground tabular-nums">
-                {number.format(result.width)} × {number.format(result.height)}
-              </span>
-            </figcaption>
-          </figure>
+          <PreviewSampler
+            key={result.src}
+            src={result.src}
+            name={result.name}
+            width={result.width}
+            height={result.height}
+            lang={lang}
+            messages={m}
+            pickable={result.histogram.pixels > 0}
+          />
           {result.histogram.pixels ? (
             <HistogramChart
               histogram={result.histogram}

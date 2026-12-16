@@ -39,7 +39,7 @@ async function analyze(source: Blob): Promise<Analysis> {
     canvas.width = Math.max(1, Math.round(width * scale))
     canvas.height = Math.max(1, Math.round(height * scale))
     context.drawImage(bitmap, 0, 0, canvas.width, canvas.height)
-    const preview = await canvas.convertToBlob({ type: "image/webp" })
+    const preview = await canvas.convertToBlob({ type: "image/png" })
     return { width, height, histogram, preview }
   } finally {
     bitmap.close()

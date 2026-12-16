@@ -15,3 +15,5 @@ Med skalaen **Lineær** er stolpehøyden direkte proporsjonal med antall piksler
 ## Hva histogramviseren måler
 
 Viseren teller pikslene i 8-bitsbildet slik nettleseren gjengir det, med de opprinnelige bildemålene. Lysstyrken beregnes som en vektet kombinasjon av rødt, grønt og blått. Grønt teller mest. Helt gjennomsiktige piksler hoppes over, og hver delvis gjennomsiktig piksel telles én gang. RGB-verdiene for slike piksler kan avrundes under gjengivelsen. Ett stillbilde fra animerte bilder blir analysert. Bildene behandles på enheten din.
+
+Beveg markøren over eller trykk på forhåndsvisningen for å hente en pikselfarge; avlesningen viser en markør i fargesirkelen med RGB- og HSV-verdier, og med tastaturet kan du flytte prøven med piltastene. Fargepipetten sampler forhåndsvisningsbildet, ikke originalpikslene i full oppløsning.

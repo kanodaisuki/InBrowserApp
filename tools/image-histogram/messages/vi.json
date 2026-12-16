@@ -24,5 +24,13 @@
   "highlights": "Vùng sáng",
   "atBlack": "Ở mức 0",
   "atWhite": "Ở mức 255",
-  "transparent": "Ảnh này hoàn toàn trong suốt. Hãy mở ảnh khác để xem histogram."
+  "transparent": "Ảnh này hoàn toàn trong suốt. Hãy mở ảnh khác để xem histogram.",
+  "pickColor": "Chọn màu từ ảnh",
+  "pickColorHint": "Di chuột qua hoặc chạm vào ảnh để lấy mẫu màu. Khi ảnh được chọn bằng bàn phím, hãy dùng các phím mũi tên.",
+  "sampledColor": "Màu đã lấy mẫu",
+  "transparentPixel": "Điểm ảnh trong suốt",
+  "hue": "Sắc thái",
+  "saturation": "Độ bão hòa",
+  "value": "Giá trị",
+  "alpha": "Alpha"
 }

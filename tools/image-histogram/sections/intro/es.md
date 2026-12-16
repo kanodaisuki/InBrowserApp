@@ -15,3 +15,5 @@ Usa la escala **Lineal** para que la altura de cada barra sea proporcional al n�
 ## Qué mide el visor
 
 El visor cuenta los píxeles de la imagen de 8 bits que renderiza el navegador, a su tamaño original. La luminosidad se calcula combinando los valores de rojo, verde y azul, con mayor peso para el verde. Los píxeles completamente transparentes se omiten y cada píxel parcialmente transparente se cuenta una vez, aunque el navegador puede redondear sus valores RGB al renderizar la imagen. En una imagen animada se analiza un solo fotograma. Las imágenes se procesan en tu dispositivo.
+
+Pasa el puntero sobre la vista previa o tócala para muestrear el color de un píxel; la lectura muestra un marcador en la rueda de color con valores RGB y HSV, y con el teclado puedes mover la muestra con las flechas. El cuentagotas muestrea la imagen de vista previa, no los píxeles originales a resolución completa.

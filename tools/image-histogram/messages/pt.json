@@ -24,5 +24,13 @@
   "highlights": "Realces",
   "atBlack": "No nível 0",
   "atWhite": "No nível 255",
-  "transparent": "Esta imagem é totalmente transparente. Abra outra imagem para ver o histograma."
+  "transparent": "Esta imagem é totalmente transparente. Abra outra imagem para ver o histograma.",
+  "pickColor": "Escolher cor da imagem",
+  "pickColorHint": "Passe o ponteiro sobre a imagem ou toque nela para amostrar uma cor. Com foco do teclado, use as setas.",
+  "sampledColor": "Cor amostrada",
+  "transparentPixel": "Pixel transparente",
+  "hue": "Matiz",
+  "saturation": "Saturação",
+  "value": "Valor",
+  "alpha": "Alfa"
 }

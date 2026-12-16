@@ -15,3 +15,5 @@ Dùng **Tuyến tính** để so sánh chiều cao các cột theo tỷ lệ tr�
 ## Công cụ đo những gì
 
 Công cụ đếm pixel trên ảnh 8 bit do trình duyệt kết xuất, theo kích thước gốc. Độ sáng là tổng có trọng số của ba kênh đỏ, lục và lam, trong đó kênh lục có trọng số lớn nhất. Công cụ bỏ qua pixel hoàn toàn trong suốt và đếm mỗi pixel trong suốt một phần đúng một lần, dù giá trị RGB của pixel có thể được làm tròn khi kết xuất. Với ảnh động, công cụ phân tích một khung hình tĩnh. Ảnh được xử lý trên thiết bị của bạn.
+
+Di chuột qua hoặc chạm vào ảnh xem trước để lấy mẫu màu của một điểm ảnh; phần hiển thị cho biết điểm đánh dấu trên vòng màu cùng các giá trị RGB và HSV, và người dùng bàn phím có thể di chuyển điểm lấy mẫu bằng các phím mũi tên. Ống hút mẫu lấy từ ảnh xem trước, không phải từ các điểm ảnh gốc ở độ phân giải đầy đủ.

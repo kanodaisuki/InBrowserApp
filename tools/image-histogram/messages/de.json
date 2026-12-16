@@ -24,5 +24,13 @@
   "highlights": "Lichter",
   "atBlack": "Bei Tonwert 0",
   "atWhite": "Bei Tonwert 255",
-  "transparent": "Das Bild ist vollständig transparent. Öffne ein anderes Bild, um ein Histogramm anzuzeigen."
+  "transparent": "Das Bild ist vollständig transparent. Öffne ein anderes Bild, um ein Histogramm anzuzeigen.",
+  "pickColor": "Farbe aus Bild aufnehmen",
+  "pickColorHint": "Fahre über das Bild oder tippe darauf, um eine Farbe aufzunehmen. Bei Tastaturfokus kannst du die Pfeiltasten verwenden.",
+  "sampledColor": "Aufgenommene Farbe",
+  "transparentPixel": "Transparentes Pixel",
+  "hue": "Farbton",
+  "saturation": "Sättigung",
+  "value": "Wert",
+  "alpha": "Alpha"
 }

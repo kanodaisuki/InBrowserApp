@@ -15,3 +15,5 @@ Na skali **liniowej** wysokość słupków jest wprost proporcjonalna do liczby 
 ## Co mierzy przeglądarka histogramów
 
 Narzędzie zlicza piksele 8-bitowego obrazu wyrenderowanego przez przeglądarkę w oryginalnej rozdzielczości. Jasność oblicza na podstawie ważonej kombinacji kanałów czerwonego, zielonego i niebieskiego. Największą wagę ma kanał zielony. Całkowicie przezroczyste piksele są pomijane, a każdy częściowo przezroczysty piksel jest liczony raz. Wartości RGB takich pikseli mogą zostać zaokrąglone podczas renderowania. W przypadku animacji analizowana jest jedna nieruchoma klatka. Obrazy są przetwarzane na Twoim urządzeniu.
+
+Najedź na podgląd lub stuknij go, aby pobrać kolor piksela; odczyt pokazuje znacznik na kole kolorów oraz wartości RGB i HSV, a użytkownicy klawiatury mogą przesuwać próbkę strzałkami. Pipeta próbkuje obraz podglądu, a nie oryginalne piksele w pełnej rozdzielczości.

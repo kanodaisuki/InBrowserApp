@@ -15,3 +15,5 @@ Use **Linear** to compare bar heights in direct proportion to pixel counts. Try 
 ## What the viewer measures
 
 The viewer counts pixels from the browser-rendered 8-bit image without resizing it first. Brightness uses a weighted combination of red, green, and blue, giving green the most weight. Fully transparent pixels are skipped, and each partially transparent pixel counts once, though its RGB values can be rounded during rendering. Animated images are analyzed as a still frame. Your images are processed on your device.
+
+Hover over or tap the preview to sample a pixel color; the readout shows a color wheel marker with RGB and HSV values, and keyboard users can move the sample with the arrow keys. The picker samples the preview image, not the original full-resolution pixels.

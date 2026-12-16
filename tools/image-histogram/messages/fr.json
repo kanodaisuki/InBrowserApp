@@ -24,5 +24,13 @@
   "highlights": "Hautes lumières",
   "atBlack": "Au niveau 0",
   "atWhite": "Au niveau 255",
-  "transparent": "Cette image est entièrement transparente. Ouvrez une autre image pour afficher son histogramme."
+  "transparent": "Cette image est entièrement transparente. Ouvrez une autre image pour afficher son histogramme.",
+  "pickColor": "Prélever une couleur dans l’image",
+  "pickColorHint": "Survolez l’image ou touchez-la pour prélever une couleur. Avec le focus clavier, utilisez les flèches.",
+  "sampledColor": "Couleur prélevée",
+  "transparentPixel": "Pixel transparent",
+  "hue": "Teinte",
+  "saturation": "Saturation",
+  "value": "Valeur",
+  "alpha": "Alpha"
 }
